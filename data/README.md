@@ -55,11 +55,11 @@ description of each file's contents. Summary of what each script expects:
 | `03_Transcriptomics_Px_TPM.txt` | `scripts/transcriptomics/03_detected_genes.R` |
 | `04_Px_Annotations_eggNOG-mapper.xlsx` | `scripts/transcriptomics/02_Px_transcriptomics.R` (optional, KEGG enrichment) |
 | `Cm_functional_annotation.tsv` | `scripts/transcriptomics/01_Cm_transcriptomics.R` (optional, GO/KEGG enrichment - see note) |
-| `002_METABO_NEG_AVG.txt` | `scripts/metabolomics/01_metabolomics_workflow.R` |
-| `002_METABO_POS_AVG.txt` | `scripts/metabolomics/01_metabolomics_workflow.R` |
-| `003_METABO_COMB_AVG.txt` | `scripts/metabolomics/01_metabolomics_workflow.R` |
-| `14_Metabolomics_Sets.xlsx` | `scripts/metabolomics/02_pathway_enrichment.R` |
-| `15_Metabolomics_Significant.xlsx` | `scripts/metabolomics/03_dynamic_metabolites.R` |
+| `002_METABO_NEG_AVG.txt` | not currently used by any script in this repository |
+| `002_METABO_POS_AVG.txt` | not currently used by any script in this repository |
+| `003_METABO_COMB_AVG.txt` | not currently used by any script in this repository |
+| `14_Metabolomics_Sets.xlsx` | `scripts/metabolomics/03_Fig5c_enrichment.R` |
+| `15_Metabolomics_Significant.xlsx` | `scripts/metabolomics/01_Fig5a_pca.R`, `scripts/metabolomics/02_Fig5b_dynamic.R` |
 
 ## Known issue: `Cm_functional_annotation.tsv`
 

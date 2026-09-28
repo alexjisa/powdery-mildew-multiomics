@@ -47,9 +47,9 @@ PxCm-multiomics/
 │   │   └── 03_detected_genes.R       # Detected-genes (TPM>=1) violin plot
 │   │
 │   └── metabolomics/
-│       ├── 01_metabolomics_workflow.R  # QC, PCA/t-SNE/UMAP, DAM analysis
-│       ├── 02_pathway_enrichment.R     # KEGG pathway coverage plot
-│       └── 03_dynamic_metabolites.R    # Top 20 dynamic-features heatmap
+│       ├── 01_Fig5a_pca.R              # PCA by condition (Mock/Inoculated) on significant DAMs
+│       ├── 02_Fig5b_dynamic.R          # Top 20 dynamic-features heatmap
+│       └── 03_Fig5c_enrichment.R       # KEGG pathway coverage plot
 │
 ├── data/
 │   └── README.md                     # Where to download inputs, expected layout
@@ -77,9 +77,9 @@ Run every script from the project root, e.g.:
 Rscript scripts/transcriptomics/01_Cm_transcriptomics.R
 Rscript scripts/transcriptomics/02_Px_transcriptomics.R
 Rscript scripts/transcriptomics/03_detected_genes.R
-Rscript scripts/metabolomics/01_metabolomics_workflow.R
-Rscript scripts/metabolomics/02_pathway_enrichment.R
-Rscript scripts/metabolomics/03_dynamic_metabolites.R
+Rscript scripts/metabolomics/01_Fig5a_pca.R
+Rscript scripts/metabolomics/02_Fig5b_dynamic.R
+Rscript scripts/metabolomics/03_Fig5c_enrichment.R
 ```
 
 Each script's header documents its exact inputs, outputs, and usage. Within

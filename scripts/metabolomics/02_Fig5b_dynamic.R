@@ -1,12 +1,12 @@
 # =============================================================================
-# Script:  03_dynamic_metabolites.R
+# Script:  02_Fig5b_dynamic.R
 # Purpose: Plot a heatmap of the 20 significant metabolomics features with
 #          the highest variance across time (row z-scored mean intensity per
 #          time point), faceted by condition (Mock / Inoculated).
 #
 # Input:   data/metabolomics/15_Metabolomics_Significant.xlsx (sheet "Significant")
 # Output:  results/metabolomics/dynamic_metabolites/Top20_dynamic_metabolites_heatmap.{png,svg}
-# Usage:   Rscript scripts/metabolomics/03_dynamic_metabolites.R
+# Usage:   Rscript scripts/metabolomics/02_Fig5b_dynamic.R
 #          (run from the project root; see data/README.md to obtain inputs)
 # =============================================================================
 

@@ -1,5 +1,5 @@
 # =============================================================================
-# Script:  02_pathway_enrichment.R
+# Script:  03_Fig5c_enrichment.R
 # Purpose: Plot KEGG pathway coverage for the top 16 enriched pathways from
 #          the MarVis-Pathway output, as a bubble plot (coverage on x, pathway
 #          on y, bubble size = putative compound hits, color = enrichment
@@ -7,7 +7,7 @@
 #
 # Input:   data/metabolomics/14_Metabolomics_Sets.xlsx
 # Output:  results/metabolomics/pathway_enrichment/metabolomics_pathway_coverage.{png,pdf,svg}
-# Usage:   Rscript scripts/metabolomics/02_pathway_enrichment.R
+# Usage:   Rscript scripts/metabolomics/03_Fig5c_enrichment.R
 #          (run from the project root; see data/README.md to obtain inputs)
 # =============================================================================
 

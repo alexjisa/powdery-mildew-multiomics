@@ -62,23 +62,23 @@ not inferred.
 - **Rows**: 3,901 features (matches the 3,901 ESI- features reported in the article's Technical Validation).
 - **Columns**: 72 samples, `<time>h_<condition>_R<replicate>`.
 - **Values**: peak intensities, averaged across the two technical replicates per biological sample (per the "AVG" filename and the article's Methods).
-- **Used by**: `scripts/metabolomics/01_metabolomics_workflow.R` (dataset tag `NEG`).
+- **Used by**: not currently used by any script in this repository.
 
 ### `002_METABO_POS_AVG.txt`
 - Same format as the NEG file, positive ionization mode (ESI+).
 - **Rows**: 8,215 features (matches the article's 8,215 ESI+ features).
-- **Used by**: `scripts/metabolomics/01_metabolomics_workflow.R` (dataset tag `POS`).
+- **Used by**: not currently used by any script in this repository.
 
 ### `003_METABO_COMB_AVG.txt`
 - Same format, combining NEG and POS features.
 - **Rows**: 12,116 features (= 3,901 + 8,215, i.e. the union of both ionization modes).
-- **Used by**: `scripts/metabolomics/01_metabolomics_workflow.R` (dataset tag `COMB`).
+- **Used by**: not currently used by any script in this repository.
 
 ### `14_Metabolomics_Sets.xlsx`
 - **Omics layer**: MarVis-Pathway pathway/set enrichment output.
 - **Rows**: 67 pathways/sets.
 - **Columns**: `Index`, `Set ID`, `Set name`, `Score`, `Size`, `Marker hits`, `Entry hits`, `Cpd hits`, `Db/cpd/intern hits`.
-- **Used by**: `scripts/metabolomics/02_pathway_enrichment.R` (KEGG-prefixed sets only, top 16 by score/hits/coverage).
+- **Used by**: `scripts/metabolomics/03_Fig5c_enrichment.R` (KEGG-prefixed sets only, top 16 by score/hits/coverage).
 
 ### `15_Metabolomics_Significant.xlsx`
 - **Omics layer**: significant differentially accumulated metabolite features (MarVis-Filter ANOVA output) and their putative metabolite annotations.
@@ -86,4 +86,4 @@ not inferred.
   - `Significant`: 352 rows (matches the article's 352 significant metabolic features). Columns: `ID`, `rt`, `m/z (corrected)`, 72 sample intensity columns, `dataset`, `ANOVApValue_FDR`, `ARule`, `nC13`, `CosSum`, `FormerY`, `nC`, `MarVisPathwayEntries`.
   - `Putative`: 89 rows (matches the article's 89 features with putative metabolite annotations); not read by any script in this repository.
 - **Values**: processed/normalized intensities per sample, plus per-feature ANOVA FDR-adjusted p-value and annotation metadata.
-- **Used by**: `scripts/metabolomics/03_dynamic_metabolites.R` (reads the `Significant` sheet only).
+- **Used by**: `scripts/metabolomics/01_Fig5a_pca.R` (PCA by condition on all 352 features, Pareto-scaled, reads the `Significant` sheet and the `ID` column) and `scripts/metabolomics/02_Fig5b_dynamic.R` (top-20-by-variance heatmap, reads the `Significant` sheet only).
