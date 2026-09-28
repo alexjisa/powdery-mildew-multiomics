@@ -25,7 +25,7 @@ below.
 
 - **Raw RNA-seq data (FASTQ):** NCBI Sequence Read Archive (SRA), BioProject [PRJNA1454108](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1454108).
 - **Raw LC-MS/MS data (vendor raw and CDF files):** MetaboLights, accession [MTBLS15447](https://www.ebi.ac.uk/metabolights/MTBLS15447).
-- **Processed transcriptomics and metabolomics data:** Zenodo, [DOI: 10.5281/zenodo.19555639](https://doi.org/10.5281/zenodo.19555639).
+- **Processed transcriptomics and metabolomics data:** Zenodo, [DOI: 10.5281/zenodo.19555639](https://zenodo.org/records/19555639).
 
 The Zenodo repository includes count and TPM matrices, differential
 expression results, functional enrichment results, processed metabolomics
